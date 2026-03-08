@@ -1,0 +1,60 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasta Scaler - CM1040 Project</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+    <div class="main-content">
+    <h1>Multi-Course Meal Scaler</h1>
+    <p>Adjust the diners to scale the whole menu!</p>
+
+    <div class="input-section sticky-input">
+        <label for="servings">Number of Diners:</label>
+        <input type="number" id="servings" value="2" min="1">
+    </div>
+
+    <div class="recipe-card">
+        <h2>Starter: Bruschetta</h2>
+        <img src="bruschetta.jpg" alt="A close up of four slices of sourdough bruschetta topped with tomatoes and fresh basil" class="recipe-image">
+        <ul>
+            <li><span id="bread">4</span> Slices of Sourdough</li>
+            <li><span id="tomatoes">3</span> Large Tomatoes</li>
+            <li><span id="basil">6</span> Fresh Basil Leaves</li>
+        </ul>
+    </div>
+
+    <div class="recipe-card">
+        <h2>Main: Tomato Pasta</h2>
+        <img src="pasta.jpg" alt="A bowl of spaghetti with rich red tomato sauce, garnished with parmesan cheese and fresh herbs" class="recipe-image">
+        <ul>
+            <li><span id="pasta">200</span>g Pasta</li>
+            <li><span id="sauce">150</span>ml Sauce</li>
+            <li><span id="garlic">2</span> Cloves Garlic</li>
+        </ul>
+    </div>
+
+    <div class="recipe-card">
+        <h2>Dessert: Chocolate Mousse</h2>
+        <img src="mousse.jpg" alt="Two small glass bowls filled with light, airy chocolate mousse, topped with a dollop of whipped cream" class="recipe-image">
+        <ul>
+            <li><span id="chocolate">100</span>g Dark Chocolate</li>
+            <li><span id="cream">150</span>ml Heavy Cream</li>
+            <li><span id="sugar">1</span> tbsp Sugar</li>
+        </ul>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
